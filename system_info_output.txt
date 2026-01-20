@@ -1,0 +1,7 @@
+System Information
+------------------
+Hostname: DESKTOP-0IPKT8O
+Current User: rinath_goelpwd
+Date & Time: Tue Jan 20 06:11:37 UTC 2026
+Uptime:
+ 06:11:37 up 2 min,  1 user,  load average: 0.00, 0.00, 0.00
